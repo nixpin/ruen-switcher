@@ -1,0 +1,17 @@
+# Executables
+ruen-switcher
+
+# Object files
+*.o
+
+# Editor temporary files
+*.swp
+*~
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS junk
+.DS_Store
+Thumbs.db
